@@ -1114,6 +1114,12 @@ const baseThemeSets: BaseThemeGroup[] = [
         mainColor: 'oklch(72.0% 0.145 330.0 / 1)',
         secondaryColor: 'oklch(60.0% 0.075 260.0 / 1)',
       },
+      {
+        id: 'riverstone-gray',
+        backgroundColor: 'oklch(20.0% 0.010 260.0 / 1)',
+        mainColor: 'oklch(78.0% 0.020 90.0 / 1)',
+        secondaryColor: 'oklch(55.0% 0.035 240.0 / 1)'
+      },
     ],
   },
   {
